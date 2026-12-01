@@ -8,7 +8,7 @@ Developed during an AWS hackathon, the project earned **1st Place**.
 
 <p align="center">
   <a href="https://zprintln.github.io/me/smartRealtor.html">
-    <img src="https://img.shields.io/badge/View_Case_Study-Visit_Portfolio-000000?style=for-the-badge" alt="View Smart Realtor Case Study" />
+    <img src="https://img.shields.io/badge/View_Portfolio_Case_Study-000000?style=for-the-badge" alt="View Smart Realtor Case Study" />
   </a>
 </p>
 
