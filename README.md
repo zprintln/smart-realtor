@@ -1,12 +1,16 @@
 # Smart Realtor
 ### AI-Powered Semantic Property Search Platform
-
-<img width="1920" height="1440" alt="467shots_so" src="https://github.com/user-attachments/assets/615ab8a9-9e94-4f73-b9f2-8163c2ebd727" />
-
+<img width="1920" height="1440" alt="467shots_so" src="https://github.com/user-attachments/assets/a1492553-afd1-4750-9f3d-3b9b82f00e42" />
 
 Smart Realtor is an AI-powered property search application that helps future home buyers discover properties based on natural-language queries and personalized preferences.
 
 Developed during an AWS hackathon, the project earned **1st Place**.
+
+<p align="center">
+  <a href="https://zprintln.github.io/me/smartRealtor.html">
+    <img src="https://img.shields.io/badge/View_Case_Study-Visit_Portfolio-000000?style=for-the-badge" alt="View Smart Realtor Case Study" />
+  </a>
+</p>
 
 ## Overview
 
